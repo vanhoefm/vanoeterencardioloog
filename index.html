@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. I. Van Oeteren | Cardioloog Houthalen</title>
+    <meta name="description" content="Praktijk van Dr. I. Van Oeteren, cardioloog in Houthalen. Gespecialiseerd in imaging en hartfalen.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for better typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for accessibility icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Physician",
+      "name": "Dr. I. Van Oeteren",
+      "medicalSpecialty": "Cardiovascular",
+      "description": "Cardioloog in Houthalen met focus op imaging en hartfalen.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Stationsstraat 55",
+        "postalCode": "3530",
+        "addressLocality": "Houthalen",
+        "addressCountry": "BE"
+      },
+      "telephone": "+3211373565",
+      "url": "https://vanoeterencardioloog.be/",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Tuesday", "Wednesday", "Friday"]
+        }
+      ],
+      "availableService": [
+        "Raadpleging",
+        "ECG",
+        "Transthoracale echocardiografie",
+        "Fietsproef",
+        "Duplex halsvaten"
+      ]
+    }
+    </script>
+</head>
+<body>
+
+    <header>
+        <div class="container header-flex">
+            <div class="header-text">
+                <h1>Dr. I. Van Oeteren</h1>
+                <p class="subtitle">Cardioloog</p>
+                <div class="specialties">
+                    <span><i class="fas fa-microscope"></i> Imaging</span>
+                    <span><i class="fas fa-heart-pulse"></i> Hartfalen</span>
+                </div>
+            </div>
+            <div class="header-avatar">
+                <img src="fotos/dokter_avatar.svg" alt="Dr. I. Van Oeteren" class="doctor-avatar">
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. Afspraken Element -->
+        <section id="afspraken" class="section highlight">
+            <div class="container">
+                <div class="afspraak-box">
+                    <i class="fas fa-calendar-check afspraak-icon"></i>
+                    <h2>Afspraak Maken</h2>
+                    <p>Afspraken voor een raadpleging of onderzoek worden gemaakt via Hartcentrum Hasselt:</p>
+                    <a href="tel:011373565" class="phone-link">
+                        <i class="fas fa-phone"></i> 011/37 35 65
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Mogelijke Onderzoeken -->
+        <section id="onderzoeken" class="section">
+            <div class="container">
+                <h2>Mogelijke Onderzoeken</h2>
+                <ul class="services-list">
+                    <li><i class="fas fa-check-circle"></i> Raadpleging</li>
+                    <li><i class="fas fa-check-circle"></i> ECG</li>
+                    <li><i class="fas fa-check-circle"></i> Transthoracale echocardiografie</li>
+                    <li><i class="fas fa-check-circle"></i> Fietsproef</li>
+                    <li><i class="fas fa-check-circle"></i> Duplex halsvaten</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 3. Geconventioneerd & Raadplegingen -->
+        <section id="praktijk-info" class="section alt-bg">
+            <div class="container">
+                <div class="info-grid">
+                    <div class="info-card">
+                        <i class="fas fa-file-contract"></i>
+                        <h3>Geconventioneerd</h3>
+                        <p>Dr. I. Van Oeteren is volledig geconventioneerd.</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>Raadplegingen</h3>
+                        <p class="schedule-intro">Na afspraak op de volgende dagen:</p>
+                        <div class="days-flex">
+                            <span class="day-badge">Dinsdag</span>
+                            <span class="day-badge">Woensdag</span>
+                            <span class="day-badge">Vrijdag</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Praktijk Fotogalerij -->
+        <section id="galerij" class="section">
+            <div class="container">
+                <h2>De Praktijk</h2>
+                <div class="gallery">
+                    <img src="fotos/praktijk-binnen-1.jpeg" alt="Foto van het interieur van de praktijk">
+                    <img src="fotos/praktijk-gevel-buiten.jpeg" alt="Gevel van de praktijk van Dr. I. Van Oeteren in Houthalen">
+                    <img src="fotos/praktijk-wachtruimte-binnen.jpeg" alt="Foto van de wachtruimte in de praktijk">
+                    <img src="fotos/praktijk-binnen-2.jpeg" alt="Foto van het interieur van de praktijk">
+                    <img src="fotos/praktijk-binnen-3.jpeg" alt="Foto van het interieur van de praktijk">
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Locatie -->
+        <section id="locatie" class="section highlight">
+            <div class="container">
+                <h2>Locatie</h2>
+                <div class="location-content">
+                    <div class="address">
+                        <p><i class="fas fa-map-marker-alt"></i> Stationsstraat 55<br>3530 Houthalen</p>
+                    </div>
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2511.4583196425!2d5.370335876885368!3d51.02613584510006!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c13ac367468639%3A0x6b09930f78103328!2sStationsstraat%2055%2C%203530%20Houthalen-Helchteren!5e0!3m2!1snl!2sbe!4v1710000000000!5m2!1snl!2sbe" 
+                            width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Afbeelding vergroten">
+        <span class="lightbox-close" aria-label="Sluit afbeelding">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" alt="">
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Dr. I. Van Oeteren - Cardiologie</p>
+        </div>
+    </footer>
+
+    <script>
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const closeBtn = document.querySelector('.lightbox-close');
+
+        // Select all images in the gallery
+        document.querySelectorAll('.gallery img').forEach(image => {
+            image.style.cursor = 'pointer'; // Show hand cursor
+            
+            image.addEventListener('click', () => {
+                lightboxImg.src = image.src;
+                lightboxImg.alt = image.alt;
+                lightbox.classList.add('active');
+                document.body.style.overflow = 'hidden'; // Prevent background scrolling
+            });
+        });
+
+        // Close lightbox function
+        const closeLightbox = () => {
+            lightbox.classList.remove('active');
+            document.body.style.overflow = ''; // Enable background scrolling
+        };
+
+        // Event listeners for closing
+        closeBtn.addEventListener('click', closeLightbox);
+        
+        // Close on clicking outside the image (the dark overlay background)
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) {
+                closeLightbox();
+            }
+        });
+
+        // Close on pressing Escape key (desktop)
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && lightbox.classList.contains('active')) {
+                closeLightbox();
+            }
+        });
+    </script>
+
+</body>
+</html>

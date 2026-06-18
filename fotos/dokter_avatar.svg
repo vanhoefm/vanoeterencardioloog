@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-label="Dr. I. Van Oeteren">
+    <circle cx="50" cy="50" r="48" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <!-- Head & neck -->
+    <path d="M50,25 C42,25 38,30 38,38 C38,46 42,50 50,50 C58,50 62,46 62,38 C62,30 58,25 50,25 Z" fill="#e0a98c"/>
+    <!-- Hair (stylized professional hair) -->
+    <path d="M50,23 C41,23 37,28 37,34 C39,34 41,31 44,32 C47,33 48,29 50,29 C52,29 53,33 56,32 C59,31 61,34 63,34 C63,28 59,23 50,23 Z" fill="#2d3748"/>
+    <!-- Clothes (Stethoscope and doctor's coat) -->
+    <path d="M30,75 C30,62 38,58 45,58 L55,58 C62,58 70,62 70,75 L70,85 L30,85 Z" fill="#ffffff" stroke="#cbd5e0" stroke-width="1.5"/>
+    <path d="M45,58 L50,68 L55,58" fill="none" stroke="#004a99" stroke-width="2.5"/> <!-- blue shirt V-neck -->
+    <path d="M42,58 L45,85" fill="none" stroke="#cbd5e0" stroke-width="1.5"/> <!-- left lapel -->
+    <path d="M58,58 L55,85" fill="none" stroke="#cbd5e0" stroke-width="1.5"/> <!-- right lapel -->
+    <!-- Stethoscope -->
+    <path d="M43,58 C43,68 57,68 57,58" fill="none" stroke="#4a5568" stroke-width="2.5"/>
+    <path d="M50,66 L50,73" fill="none" stroke="#4a5568" stroke-width="2.5"/>
+    <circle cx="50" cy="74" r="3.5" fill="#a0aec0" stroke="#4a5568" stroke-width="1.5"/>
+</svg>
